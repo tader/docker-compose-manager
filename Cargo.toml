@@ -1,0 +1,22 @@
+[package]
+name = "docker-manager"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "dm"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+bollard = "0.18"
+clap = { version = "4", features = ["derive", "env"] }
+indicatif = { version = "0.17", features = ["tokio"] }
+serde = { version = "1", features = ["derive"] }
+serde_yaml = "0.9"
+anyhow = "1"
+futures = "0.3"
+colored = "2"
+human_bytes = { version = "0.4", features = ["fast"] }
+tokio-stream = "0.1"
+console = "0.15"
